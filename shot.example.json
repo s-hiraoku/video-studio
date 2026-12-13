@@ -1,0 +1,6 @@
+{
+  "start_image_url": "https://example.com/replace-with-your-start-frame.jpg",
+  "prompt": "A dancer hits a sharp stop, turns toward the camera, then steps into the light. Wide shot, lateral camera move, strong blue backlight, preserve the outfit and face from the reference image.",
+  "duration": "5",
+  "generate_audio": false
+}
